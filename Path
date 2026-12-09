@@ -1,0 +1,22 @@
+aws-databricks-incremental-lakehouse/
+├── data/
+│   ├── batch_1_initial/
+│   │   ├── categories_day1.csv
+│   │   ├── customers_day1.csv
+│   │   ├── order_dates_day1.csv
+│   │   ├── order_items_day1.csv
+│   │   ├── orders_day1.csv
+│   │   └── products_day1.csv
+│   └── batch_2_incremental/
+│       ├── customers_day2.csv
+│       ├── order_items_day2.csv
+│       ├── orders_day2.csv
+│       └── products_day2.csv
+├── notebooks/
+│   ├── 01_bronze_autoloader_s3.py
+│   ├── 02_silver_1_and_2_incremental.py
+│   └── 03_gold_star_schema_scd2.py
+├── screenshots/
+│   └── (Add your Power BI & Databricks lineage PNGs here)
+├── .gitignore
+└── README.md
